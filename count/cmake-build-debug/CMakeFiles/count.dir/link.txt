@@ -1,0 +1,3 @@
+"D:\CLion 2024.1.4\bin\cmake\win\x64\bin\cmake.exe" -E rm -f CMakeFiles\count.dir/objects.a
+C:\mingw64\mingw64\bin\ar.exe qc CMakeFiles\count.dir/objects.a @CMakeFiles\count.dir\objects1.rsp
+C:\mingw64\mingw64\bin\c++.exe -g -Wl,--whole-archive CMakeFiles\count.dir/objects.a -Wl,--no-whole-archive -o count.exe -Wl,--out-implib,libcount.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\count.dir\linkLibs.rsp

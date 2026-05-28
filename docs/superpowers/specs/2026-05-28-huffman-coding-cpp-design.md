@@ -55,7 +55,7 @@ This keeps the original three-stage workflow while making the repository easier 
 
 ## Documentation
 
-Write a detailed `README.md` covering:
+Write a detailed bilingual `README.md` in Chinese and English. The Chinese version should come first because the repository owner and likely primary readers are Chinese-speaking learners. The English version should mirror the same operational content so the GitHub project is understandable to a wider audience. Cover:
 
 - Project purpose and Huffman coding background.
 - Repository structure.

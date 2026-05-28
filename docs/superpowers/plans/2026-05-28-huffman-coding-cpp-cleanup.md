@@ -228,7 +228,7 @@ huffman_count [input_text] [output_frequency_file]
 
 Default input is `data/input/Words.txt`; default output is `data/output/DataFile.data`.
 
-The program counts every byte/character in the input file and writes one line per character as `<symbol> <count>`. Space is written as `# <count>` so the file can be parsed with stream extraction.
+The program counts every byte/character in the input file and writes one line per character as `<ascii_code> <count>`. Numeric serialization is used so spaces, newlines, and tabs can be parsed without ambiguity.
 
 - [ ] **Step 2: Verify GREEN for count target**
 
@@ -265,7 +265,7 @@ data/output/HCode.data
 data/output/Code.txt
 ```
 
-The implementation reads frequency data, builds a Huffman tree, writes tree rows as `data weight parent lchild rchild`, writes codes as `symbol code`, and writes encoded bits to the encoded output file.
+The implementation reads frequency data, builds a Huffman tree, writes tree rows as `ascii_code weight parent lchild rchild`, writes codes as `ascii_code code`, and writes encoded bits to the encoded output file.
 
 - [ ] **Step 2: Verify GREEN for encode target**
 

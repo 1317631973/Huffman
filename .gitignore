@@ -1,0 +1,32 @@
+# Build output
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.cbp
+
+# Compiled binaries
+*.exe
+*.dll
+*.so
+*.dylib
+*.o
+*.obj
+
+# IDE files
+.idea/
+.vscode/
+
+# Generated Huffman outputs
+data/output/*
+!data/output/.gitkeep
+
+# Local worktrees and scratch files
+.worktrees/
+worktrees/
+__pycache__/
+*.pyc
+*.log
+*.tmp
